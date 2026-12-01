@@ -1,0 +1,16 @@
+{
+  "name": "LogBuddy — SIWES Logbook",
+  "short_name": "LogBuddy",
+  "description": "Turn short daily notes into SIWES logbook entries.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f3fc",
+  "theme_color": "#4a2080",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
