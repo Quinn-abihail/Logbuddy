@@ -1,0 +1,13 @@
+{
+  "name": "logbuddy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIWES logbook auto-fill PWA",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
